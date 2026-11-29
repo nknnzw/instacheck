@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstaCheck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card" id="home">
+
+  <nav class="tabs">
+    <a class="active" href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#check">Check</a>
+  </nav>
+
+  <header class="top">
+    <span class="badge">by niken</span>
+    <div class="title">InstaCheck</div>
+    <div class="icons">
+      <a class="ic i-d" href="https://discord.com/users/931374160234569780" target="_blank" rel="noopener" title="Discord: nikennazwa" aria-label="Discord: nikennazwa"><img src="img/icon-discord.png" alt=""></a>
+      <a class="ic i-i" href="https://www.facebook.com/nikenimup" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/icon-instagram.png" alt=""></a>
+      <a class="ic i-f" href="https://www.instagram.com/nknnzw" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/icon-facebook.png" alt=""></a>
+    </div>
+  </header>
+
+  <section class="panel profile">
+    <div class="strip"><div class="track">
+      <img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt="">
+    </div></div>
+    <div class="band">
+      <div class="avatar"><img src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt=""></div>
+      <div class="who">
+        <h1><span class="logo">InstaCheck</span> <small>cek / pantau / followers</small></h1>
+        <div class="pills"><span class="p1">bingung mau nulis aoa</span><span class="p2">hehe</span></div>
+      </div>
+      <img class="bocchi" src="img/download-2026-11-25t141117-131-photoroom-1.png" alt="Bocchi di dalam kardus">
+    </div>
+  </section>
+
+  <section class="panel cols">
+    <div class="left">
+      <div class="sign">WELCOME ♪ (•ᴗ•)</div>
+
+      <div class="note" id="about">
+        <p><b>Halo aku niken!</b> ini projek suka suka ajah :b</p>
+        <p> Kalau heran kenapa followers kamu ngurang trus 😹, ya udah cek aja pake ini kalau gmw cek ywdh si.</p>
+      </div>
+
+      <div class="check" id="check">
+        <p class="ask">Siapa tuh kira-kira yang unfoll igeh kamu, cek disini ya!</p>
+        <div class="drop" id="dropzone" tabindex="0" role="button">
+          <img src="img/bx-cloud-upload.png" alt="">
+          <strong>Choose a file or drag and drop it here.</strong>
+          <small>Format file: .zip </small>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <img class="mini" src="img/gemini-generated-image-zdvr8xzdvr8xzdvr-photoroom-1.png" alt="">
+      <h2 class="pencil">Cara download data IG</h2>
+      <ol>
+        <li>Klik garis 3 dibagian profil</li>
+        <li>Klik <b>Meta Account</b></li>
+        <li>Pilih <b>Your information and permission</b></li>
+        <li>Pilih <b>Export your information</b>, lalu klik<b> Create Export</b> dan pilih yang <b>instagram</b></li>
+        <li>Pilih <b>Export to device</b>, lalu <b>Customize Information(hanya ceklis Followers dan Following)</b></li>
+        <li>Pilih Date range <b>All time</b>, lalu format <b>JSON</b></li>
+      </ol>
+      <div class="tip"><b>Aman kok!</b> File zip kamu diproses langsung di browser, tidak diupload ke server mana pun.</div>
+    </div>
+  </section>
+  <p class="made">( Made by Niken )</p>
+</main>
+
+<input type="file" id="fileInput" accept=".zip,application/zip" multiple hidden>
+<div id="result" class="result" hidden></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
